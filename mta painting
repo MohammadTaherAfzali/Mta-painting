@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MTA Painting | Professional Painter in Perth, WA</title>
+  <meta name="description" content="MTA Painting is a reliable one-person painting business in Perth, WA, specialising in residential and small commercial painting." />
+  <style>
+    :root {
+      --primary: #1f4fd8;
+      --dark: #1f2933;
+      --light: #f9fafb;
+      --accent: #f59e0b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      color: var(--dark);
+      background: var(--light);
+    }
+
+    header {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                  url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 5rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto 2rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #000;
+      padding: 0.8rem 1.5rem;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 6px;
+    }
+
+    section {
+      padding: 4rem 1rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      font-size: 2.2rem;
+      color: var(--primary);
+    }
+
+    .about, .services, .why, .contact {
+      margin-bottom: 3rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .card h3 {
+      margin-bottom: 1rem;
+      color: var(--primary);
+    }
+
+    .contact-box {
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      max-width: 600px;
+      margin: auto;
+      text-align: center;
+    }
+
+    footer {
+      background: var(--dark);
+      color: white;
+      text-align: center;
+      padding: 1.5rem 1rem;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>MTA Painting</h1>
+    <p>Professional, reliable, one-person painting services in Perth, WA. Quality workmanship with honest pricing.</p>
+    <a href="#contact" class="btn">Get a Free Quote</a>
+  </header>
+
+  <section class="about">
+    <h2>About MTA Painting</h2>
+    <p style="max-width:800px; margin:auto; text-align:center;">
+      MTA Painting is a locally owned, one-person painting business based in Perth, Western Australia. 
+      I specialise in residential and small commercial painting, offering a personal, hands-on approach to every job. 
+      When you hire MTA Painting, the person you speak to is the same person who does the work — ensuring attention to detail and pride in every finish.
+    </p>
+  </section>
+
+  <section class="services">
+    <h2>Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Interior Painting</h3>
+        <p>Walls, ceilings, doors, trims, and feature walls finished cleanly and professionally.</p>
+      </div>
+      <div class="card">
+        <h3>Exterior Painting</h3>
+        <p>Weather-resistant coatings for homes, fences, garages, and outdoor structures.</p>
+      </div>
+      <div class="card">
+        <h3>Residential</h3>
+        <p>Homes, units, rentals, touch-ups, and repaints with minimal disruption.</p>
+      </div>
+      <div class="card">
+        <h3>Small Commercial</h3>
+        <p>Offices, shops, and small commercial spaces painted efficiently and reliably.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="why">
+    <h2>Why Choose MTA Painting?</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Owner Operated</h3>
+        <p>You deal directly with the painter — no subcontractors or surprises.</p>
+      </div>
+      <div class="card">
+        <h3>Quality Work</h3>
+        <p>Careful preparation, premium materials, and a clean finish every time.</p>
+      </div>
+      <div class="card">
+        <h3>Honest Pricing</h3>
+        <p>Clear quotes, fair pricing, and no hidden costs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Get a Free Quote</h2>
+    <div class="contact-box">
+      <p><strong>Servicing Perth, WA and surrounding suburbs</strong></p>
+      <p style="margin-top:1rem;">Call or email to discuss your project and arrange a free quote.</p>
+      <p style="margin-top:1.5rem; font-size:1.1rem;">
+        📞 Phone: <strong>0400 000 000</strong><br />
+        ✉️ Email: <strong>mtapainting@email.com</strong>
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 MTA Painting | Perth, Western Australia</p>
+  </footer>
+
+</body>
+</html>
